@@ -1,40 +1,38 @@
 # Rubén Cabrero Borrego
 
-**Junior Web Developer | Generative AI · Automation · Technical SEO**  
-Madrid, Spain · [LinkedIn](https://www.linkedin.com/in/ruben-cabrero-borrego-abb0b1131/)
+**Desarrollador Web Junior | IA generativa · Automatización · SEO técnico**  
+Madrid, España · [LinkedIn](https://www.linkedin.com/in/ruben-cabrero-borrego-abb0b1131/)
 
-I'm a web developer with a background in Web Application Development (DAW) and hands-on experience delivering and maintaining websites in production. I enjoy combining web development, AI-assisted workflows and automation to solve practical problems.
+Soy desarrollador web, titulado en Desarrollo de Aplicaciones Web (DAW), con experiencia en la creación, mantenimiento y publicación de sitios web en producción. Me interesa combinar la programación, la inteligencia artificial y la automatización para resolver problemas reales.
 
-## Professional experience
+## Experiencia profesional
 
-- **Reeno** — Junior Web Developer (June 2026–present), following a web development internship (January–June 2026).
-- Contributed to the development and maintenance of **100+ production websites**, including **30+ websites and micro-apps built with AI-assisted tools**.
-- Experience with website deployments, responsive design, technical SEO, analytics and workflow automation.
-- Contributed to an initial proof of concept involving Amazon Bedrock.
+- **Reeno** — Desarrollador Web Junior desde junio de 2026, tras realizar prácticas de enero a junio de 2026.
+- Participación en la creación y mantenimiento de **más de 100 webs en producción**, incluidas **más de 30 webs y microaplicaciones desarrolladas con herramientas de IA**.
+- Experiencia en despliegues, diseño responsive, SEO técnico, analítica web y automatización de procesos.
+- Colaboración en una prueba de concepto con Amazon Bedrock.
 
-## Technologies
+## Tecnologías
 
-| Area | Tools and technologies |
+| Área | Herramientas y tecnologías |
 | --- | --- |
 | Frontend | JavaScript, TypeScript, React, Tailwind CSS, HTML, CSS |
 | Backend | PHP, Symfony, Laravel, Node.js |
-| Databases | MySQL, MariaDB |
-| DevOps | Git, GitHub, Docker, Linux, AWS fundamentals |
-| Automation & AI | n8n, Lovable, AI-assisted development |
-| Web quality | Google Tag Manager, Google Analytics, technical SEO |
+| Bases de datos | MySQL, MariaDB |
+| DevOps | Git, GitHub, Docker, Linux, fundamentos de AWS |
+| Automatización e IA | n8n, Lovable, desarrollo asistido por IA |
+| SEO y analítica | Google Tag Manager, Google Analytics, SEO técnico |
 
-## Education & certifications
+## Formación y certificaciones
 
-- Higher Technician in Web Application Development (DAW).
-- Professional Certificate in Artificial Intelligence — IM Digital Business School (2026).
-- Microcredential in Artificial Intelligence — UTAMED (200 hours / 8 ECTS, 2026).
+- Técnico Superior en Desarrollo de Aplicaciones Web (DAW).
+- Professional Certificate en Inteligencia Artificial — IM Digital Business School (2026).
+- Microcredencial en Inteligencia Artificial — UTAMED (200 horas / 8 ECTS, 2026).
 
-## What I'm building next
+## Próximos proyectos
 
-I'm preparing a personal portfolio of projects that demonstrate practical engineering skills: a restaurant management application, a technical web audit tool and automation-focused applications. I'll publish the repositories here as they become ready, with documentation and reproducible setup instructions.
+Estoy construyendo un portfolio de proyectos personales orientados a demostrar mis capacidades técnicas: una aplicación de gestión de restaurantes, una herramienta de auditoría web y aplicaciones de automatización. Publicaré los repositorios conforme estén preparados, con documentación e instrucciones de instalación reproducibles.
 
----
+## Contacto
 
-**Sobre mí:** desarrollador web junior con experiencia en producción, especializado en desarrollo web, automatización e IA aplicada. Estoy construyendo este espacio para documentar proyectos personales y seguir creciendo como programador.
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/ruben-cabrero-borrego-abb0b1131/)
+[Conecta conmigo en LinkedIn](https://www.linkedin.com/in/ruben-cabrero-borrego-abb0b1131/)
