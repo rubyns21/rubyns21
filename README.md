@@ -29,9 +29,16 @@ Soy desarrollador web, titulado en Desarrollo de Aplicaciones Web (DAW), con exp
 - Professional Certificate en Inteligencia Artificial — IM Digital Business School (2026).
 - Microcredencial en Inteligencia Artificial — UTAMED (200 horas / 8 ECTS, 2026).
 
-## Próximos proyectos
+## Proyectos destacados
 
-Estoy construyendo un portfolio de proyectos personales orientados a demostrar mis capacidades técnicas: una aplicación de gestión de restaurantes, una herramienta de auditoría web y aplicaciones de automatización. Publicaré los repositorios conforme estén preparados, con documentación e instrucciones de instalación reproducibles.
+| Proyecto | Descripción | Tecnologías |
+| --- | --- | --- |
+| [Restaurant Management System](https://github.com/rubyns21/restaurant-management-system) | Aplicación full stack de gestión de restaurantes: carta, pedidos, reservas, panel administrativo y asistente de IA opcional. TFG colaborativo. | React, Symfony, MySQL, Docker, Python |
+| [OneForBeer](https://github.com/rubyns21/OneForBeer) | Catálogo interactivo con filtros, comparador de productos, favoritos y recomendaciones personalizadas. | HTML, CSS, JavaScript |
+
+## Próximo proyecto
+
+**Web Audit Tool** — herramienta de auditoría técnica de sitios web con Node.js, TypeScript y React, orientada a detectar errores SEO, enlaces rotos, problemas de rendimiento y oportunidades de optimización. Proyecto planificado con futuras integraciones y monitorización automatizada.
 
 ## Contacto
 
